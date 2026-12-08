@@ -1,1 +1,2 @@
 B
+This is a new line in B
