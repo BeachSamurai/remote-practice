@@ -1,3 +1,4 @@
 A
 This is a new line in A
 This is a new line in A
+This is a new line in A
